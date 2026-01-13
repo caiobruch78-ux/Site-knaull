@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Knaul Transporte e Logística | Transporte Rodoviário Nacional</title>
+
+<!-- SEO -->
+<meta name="description" content="A Knaul Transporte e Logística atua no transporte rodoviário de cargas em todo o Brasil, com base em Santa Catarina. Segurança, responsabilidade e cuidado com a carga.">
+<meta name="keywords" content="transporte rodoviário, logística nacional, transporte de cargas, embarcadores, Santa Catarina">
+
+<style>
+/* =====================================================
+   IDENTIDADE VISUAL - BASEADA NO LOGO
+===================================================== */
+:root {
+    --azul-principal: #0b3265;
+    --azul-secundario: #12407d;
+    --branco: #ffffff;
+    --cinza-claro: #f3f5f7;
+    --texto: #2c2c2c;
+}
+
+/* =====================================================
+   RESET
+===================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: var(--branco);
+    color: var(--texto);
+    scroll-behavior: smooth;
+}
+
+/* =====================================================
+   HEADER FIXO
+===================================================== */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: var(--azul-principal);
+    z-index: 1000;
+}
+
+.header-container {
+    max-width: 1300px;
+    margin: auto;
+    padding: 14px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header img {
+    height: 48px;
+}
+
+nav a {
+    color: var(--branco);
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 0.95rem;
+}
+
+.btn-header {
+    background: var(--branco);
+    color: var(--azul-principal);
+    padding: 10px 18px;
+    border-radius: 4px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Espaço para header fixo */
+.offset {
+    height: 95px;
+}
+
+/* =====================================================
+   SEÇÕES
+===================================================== */
+section {
+    padding: 90px 24px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+h1 {
+    font-size: 2.8rem;
+    color: var(--azul-principal);
+    margin-bottom: 25px;
+}
+
+h2 {
+    font-size: 2.3rem;
+    color: var(--azul-principal);
+    margin-bottom: 25px;
+}
+
+h3 {
+    font-size: 1.3rem;
+    margin-bottom: 12px;
+    color: var(--azul-principal);
+}
+
+p {
+    font-size: 1rem;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* =====================================================
+   HERO
+===================================================== */
+.hero {
+    background: var(--cinza-claro);
+}
+
+.hero p {
+    max-width: 850px;
+    font-size: 1.15rem;
+}
+
+/* =====================================================
+   GRIDS / CARDS
+===================================================== */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: var(--cinza-claro);
+    padding: 30px;
+    border-radius: 6px;
+}
+
+/* =====================================================
+   LISTAS
+===================================================== */
+ul {
+    margin-top: 20px;
+}
+
+ul li {
+    margin-bottom: 10px;
+}
+
+/* =====================================================
+   FORMULÁRIO
+===================================================== */
+form {
+    display: grid;
+    gap: 16px;
+    max-width: 720px;
+}
+
+input, textarea {
+    padding: 14px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    font-size: 0.95rem;
+}
+
+textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+button {
+    background: var(--azul-principal);
+    color: var(--branco);
+    border: none;
+    padding: 16px;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+/* =====================================================
+   BOTÃO FLUTUANTE
+===================================================== */
+.btn-float {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: var(--azul-principal);
+    color: var(--branco);
+    padding: 14px 22px;
+    border-radius: 50px;
+    font-weight: bold;
+    text-decoration: none;
+    z-index: 999;
+}
+
+/* =====================================================
+   RODAPÉ
+===================================================== */
+footer {
+    background: var(--azul-principal);
+    color: var(--branco);
+    padding: 70px 24px;
+}
+
+footer p {
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+}
+
+/* =====================================================
+   RESPONSIVO
+===================================================== */
+@media(max-width: 768px) {
+    nav {
+        display: none;
+    }
+
+    h1 {
+        font-size: 2.2rem;
+    }
+
+    h2 {
+        font-size: 1.9rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="header-container">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSY3tGraUwh8iBA1gRlmGoskp0C72BBzpMVjH87ViimGg&s=10" alt="Knaul Transporte e Logística">
+        <nav>
+            <a href="#empresa">Empresa</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#estrutura">Estrutura</a>
+            <a href="#cotacao" class="btn-header">Solicitar Cotação</a>
+        </nav>
+    </div>
+</header>
+
+<div class="offset"></div>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="container">
+        <h1>Transporte rodoviário nacional com segurança, controle e cuidado humano</h1>
+        <p>
+            A Knaul Transporte e Logística atua em todo o território nacional oferecendo
+            soluções em transporte rodoviário de cargas com foco absoluto na integridade,
+            no cumprimento de prazos e no cuidado responsável com cada operação.
+        </p>
+    </div>
+</section>
+
+<!-- AUTORIDADE -->
+<section>
+    <div class="container grid">
+        <div class="card">
+            <h3>Atuação nacional</h3>
+            <p>Operações rodoviárias em todo o Brasil com planejamento e organização.</p>
+        </div>
+        <div class="card">
+            <h3>Base em Santa Catarina</h3>
+            <p>Estrutura localizada em Braço do Trombudo, com gestão próxima.</p>
+        </div>
+        <div class="card">
+            <h3>Frota monitorada</h3>
+            <p>Acompanhamento contínuo para segurança da carga.</p>
+        </div>
+        <div class="card">
+            <h3>Equipe experiente</h3>
+            <p>Profissionais comprometidos com responsabilidade e cuidado.</p>
+        </div>
+    </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section id="servicos" class="hero">
+    <div class="container">
+        <h2>Serviços</h2>
+        <p>
+            Atuamos com transporte rodoviário de cargas voltado a embarcadores
+            que valorizam organização, previsibilidade e segurança.
+        </p>
+        <ul>
+            <li>✔ Transporte rodoviário nacional</li>
+            <li>✔ Atendimento direto a embarcadores e indústrias</li>
+            <li>✔ Planejamento de rotas e prazos</li>
+            <li>✔ Compromisso com integridade da carga</li>
+            <li>✔ Comunicação clara do início ao fim</li>
+        </ul>
+    </div>
+</section>
+
+<!-- EMPRESA -->
+<section id="empresa">
+    <div class="container">
+        <h2>Sobre a Knaul Transporte e Logística</h2>
+        <p>
+            Com origem em Santa Catarina, a Knaul Transporte e Logística foi construída
+            sobre valores sólidos: responsabilidade, organização e respeito absoluto
+            aos compromissos assumidos.
+        </p>
+        <p>
+            Entendemos que cada carga representa o trabalho e a confiança de nossos clientes.
+            Por isso, cuidamos de cada operação como se fosse nossa, garantindo segurança,
+            atenção aos detalhes e entrega responsável.
+        </p>
+    </div>
+</section>
+
+<!-- ESTRUTURA -->
+<section id="estrutura" class="hero">
+    <div class="container">
+        <h2>Estrutura operacional</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Processos organizados</h3>
+                <p>Operações estruturadas para garantir controle e previsibilidade.</p>
+            </div>
+            <div class="card">
+                <h3>Gestão de prazos</h3>
+                <p>Planejamento focado no cumprimento rigoroso dos prazos.</p>
+            </div>
+            <div class="card">
+                <h3>Responsabilidade total</h3>
+                <p>Compromisso com segurança, ética e integridade.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- COTAÇÃO -->
+<section id="cotacao">
+    <div class="container">
+        <h2>Solicitar cotação</h2>
+        <p>Preencha os dados abaixo e fale diretamente conosco via WhatsApp.</p>
+
+        <form id="formCotacao">
+            <input id="empresa" placeholder="Empresa" required>
+            <input id="responsavel" placeholder="Responsável" required>
+            <input id="email" type="email" placeholder="E-mail" required>
+            <input id="telefone" placeholder="Telefone / WhatsApp" required>
+            <input id="origem" placeholder="Origem da carga" required>
+            <input id="destino" placeholder="Destino da carga" required>
+            <textarea id="descricao" placeholder="Descrição da carga" required></textarea>
+            <button type="submit">Enviar solicitação</button>
+        </form>
+    </div>
+</section>
+
+<!-- RODAPÉ -->
+<footer>
+    <div class="container">
+        <p><strong>Knaul Transporte e Logística</strong></p>
+        <p>Braço do Trombudo – Santa Catarina</p>
+        <p>Telefone / WhatsApp: (47) 3547-0142</p>
+        <p>E-mail: contato@knaultransportes.com.br</p>
+    </div>
+</footer>
+
+<a href="#cotacao" class="btn-float">Cotação</a>
+
+<script>
+document.getElementById("formCotacao").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const mensagem =
+`Solicitação de Cotação – Knaul Transporte e Logística
+
+Empresa: ${empresa.value}
+Responsável: ${responsavel.value}
+E-mail: ${email.value}
+Telefone: ${telefone.value}
+
+Origem: ${origem.value}
+Destino: ${destino.value}
+
+Descrição da carga:
+${descricao.value}`;
+
+    const url = "https://wa.me/554735470142?text=" + encodeURIComponent(mensagem);
+    window.open(url, "_blank");
+});
+</script>
+
+</body>
+</html>
